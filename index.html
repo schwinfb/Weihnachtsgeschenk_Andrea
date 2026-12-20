@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="Eine kleine Überraschung – ein Geschenk gemeinsamer Zeit.">
+  <title>Ein Geschenk für dich</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/gift-192.png">
+  <link rel="apple-touch-icon" href="icons/gift-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <main>
+    <section class="intro" id="intro" aria-label="Geschenk">
+      <div class="eyebrow"><span></span> EIN BESONDERER MOMENT <span></span></div>
+      <p class="pretitle">Für dich</p>
+      <h1>Ein Geschenk,<br><em>das von Herzen kommt.</em></h1>
+      <p class="hint">Manche Überraschungen warten nur darauf, entdeckt zu werden.</p>
+      <button class="gift-button" id="openGift" aria-label="Geschenk öffnen">
+        <span class="gift-glow"></span>
+        <span class="gift-box">
+          <span class="lid"></span><span class="box-body"></span>
+          <span class="ribbon ribbon-vertical"></span><span class="ribbon ribbon-horizontal"></span>
+          <span class="bow bow-left"></span><span class="bow bow-right"></span><span class="bow-knot"></span>
+        </span>
+        <span class="open-label">GESCHENK ÖFFNEN <span aria-hidden="true">↗</span></span>
+      </button>
+      <p class="small-note">Tippe auf das Geschenk</p>
+      <div class="bottom-mark">EINE KLEINE ÜBERRASCHUNG · 2026</div>
+    </section>
+
+    <section class="reveal" id="reveal" aria-hidden="true">
+      <div class="reveal-inner">
+        <div class="eyebrow"><span></span> DIE ÜBERRASCHUNG <span></span></div>
+        <p class="pretitle">Wir schenken uns</p>
+        <h2>gemeinsame<br><em>Erinnerungen.</em></h2>
+        <div class="gold-rule"></div>
+        <p class="message">Dieses Mal wartet kein gewöhnliches Geschenk auf dich.<br>Wir erleben etwas Besonderes – <strong>zusammen.</strong></p>
+
+        <div class="event-card">
+          <div class="event-kicker">UNSER GEMEINSAMES ERLEBNIS</div>
+          <div class="event-name">CAVALLUNA</div>
+          <div class="event-subtitle">Die Farben des Lebens</div>
+          <div class="event-divider"></div>
+          <div class="date">29.05.2027</div>
+          <div class="time">14:00 <span>UHR</span></div>
+          <div class="venue">STADTHALLE GRAZ</div>
+          <div class="event-foot">Ein unvergesslicher Nachmittag – für uns.</div>
+        </div>
+
+        <div class="trailer-panel">
+          <div class="trailer-art" aria-hidden="true">
+            <div class="light light-a"></div><div class="light light-b"></div>
+            <div class="stage-line"></div>
+            <div class="play-symbol">▶</div>
+          </div>
+          <p class="trailer-label">EIN KLEINER VORGESCHMACK</p>
+          <h3>Die Farben des Lebens</h3>
+          <p class="trailer-copy">Tauche ein in die Welt von CAVALLUNA und entdecke, worauf wir uns freuen dürfen.</p>
+          <a class="trailer-link" href="https://www.cavalluna.com/die-farben-des-lebens" target="_blank" rel="noopener noreferrer">
+            OFFIZIELLEN TRAILER ANSEHEN <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <p class="closing">Ich freue mich auf diesen Moment mit dir. <span>✦</span></p>
+        <button class="replay" id="replay">Noch einmal ansehen</button>
+      </div>
+      <div class="bottom-mark">MIT LIEBE VERSCHENKT</div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
