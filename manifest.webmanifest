@@ -1,6 +1,6 @@
 {
-  "name": "Ein Geschenk für dich",
-  "short_name": "A Gift",
+  "name": "Dein Weihnachtsgeschenk",
+  "short_name": "Dein Weihnachtsgeschenk",
   "description": "Eine besondere Überraschung",
   "start_url": "./",
   "scope": "./",
