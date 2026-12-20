@@ -1,6 +1,6 @@
-# A Gift – CAVALLUNA Überraschung
+# Ein Geschenk – CAVALLUNA Überraschung
 
-Eine kleine, mobile Geschenk-Webseite (PWA) für iPhone und NFC. Kein Apple Developer Account und keine App-Store-Veröffentlichung erforderlich.
+Eine kleine, mobile Geschenk-Webseite für iPhone und NFC. Kein Apple Developer Account und keine App-Store-Veröffentlichung erforderlich.
 
 ## Dateien
 - `index.html` – Inhalt und Struktur
@@ -11,7 +11,7 @@ Eine kleine, mobile Geschenk-Webseite (PWA) für iPhone und NFC. Kein Apple Deve
 - `icons/` – App-Icons
 
 ## Auf GitHub Pages veröffentlichen
-1. Erstelle auf GitHub ein neues Repository (z. B. `a-gift`).
+1. Erstelle auf GitHub ein neues Repository (z. B. `Ein_Geschenk`).
 2. Lade alle Dateien und den Ordner `icons` in das Repository hoch. `index.html` muss im Hauptverzeichnis liegen.
 3. Öffne **Settings → Pages**.
 4. Wähle **Deploy from a branch**, dann `main` und `/ (root)`, danach **Save**.
@@ -20,7 +20,7 @@ Eine kleine, mobile Geschenk-Webseite (PWA) für iPhone und NFC. Kein Apple Deve
 ## Auf dem iPhone installieren
 1. Öffne die veröffentlichte HTTPS-Adresse in Safari.
 2. Tippe auf **Teilen** → **Zum Home-Bildschirm**.
-3. Ändere bei Bedarf den Namen auf „A Gift“ und bestätige.
+3. Ändere bei Bedarf den Namen auf „Ein Geschenk“ und bestätige.
 4. Das schwarze/goldene Geschenk-Icon erscheint am Home-Bildschirm.
 
 Hinweis: Das ist eine Web-App, keine native iOS-App. Die Installation über Safari funktioniert ohne Apple Developer Account.
